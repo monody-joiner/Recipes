@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slow-Cooker Party Meatballs</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1f2428;
+      --muted: #5c6670;
+      --accent: #1d5b79;
+      --border: #e3e7eb;
+      --note-bg: #fff8e7;
+      --note-border: #e7c675;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .recipe {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .source-brand {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .byline {
+      margin-top: 0.4rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .meta-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .meta-value {
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-top: 0;
+    }
+
+    ul.ingredients {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul.ingredients li {
+      padding: 0.45rem 0;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    ul.ingredients input[type="checkbox"] {
+      margin-top: 0.3rem;
+      accent-color: var(--accent);
+    }
+
+    .notes {
+      background: var(--note-bg);
+      border: 1px solid var(--note-border);
+      border-left: 4px solid #c9972c;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      height: fit-content;
+    }
+
+    .notes h2 {
+      color: #7a5708;
+      border-bottom-color: var(--note-border);
+    }
+
+    .notes ul {
+      margin: 0.5rem 0 0;
+      padding-left: 1.2rem;
+    }
+
+    .notes li {
+      margin-bottom: 0.5rem;
+    }
+
+    ol.directions {
+      padding-left: 1.35rem;
+      margin: 0;
+    }
+
+    ol.directions li {
+      margin-bottom: 0.9rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      word-break: break-all;
+    }
+
+    @media (max-width: 680px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .recipe {
+        padding: 1.4rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .recipe {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="recipe">
+    <header>
+      <div class="source-brand">Delish</div>
+      <h1>Slow-Cooker Party Meatballs</h1>
+      <div class="byline">by Lauren Miyashiro &middot; Dec 14, 2016</div>
+    </header>
+
+    <section class="meta" aria-label="Recipe timing and yield">
+      <div class="meta-item">
+        <span class="meta-label">Yields</span>
+        <span class="meta-value">8</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Prep Time</span>
+        <span class="meta-value">0 hours 15 mins</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Cook Time</span>
+        <span class="meta-value">4 hours 0 mins</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Total Time</span>
+        <span class="meta-value">4 hours 15 mins</span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section aria-labelledby="ingredients-heading">
+        <h2 id="ingredients-heading">Ingredients</h2>
+        <ul class="ingredients">
+          <li><input type="checkbox" /> <span>1 lb. ground beef</span></li>
+          <li><input type="checkbox" /> <span>1/2 c. bread crumbs</span></li>
+          <li><input type="checkbox" /> <span>1 tbsp. Worcestershire sauce</span></li>
+          <li><input type="checkbox" /> <span>1 egg, lightly beaten</span></li>
+          <li><input type="checkbox" /> <span>2 tbsp. chopped chives (plus more for serving)</span></li>
+          <li><input type="checkbox" /> <span>2 garlic cloves, minced</span></li>
+          <li><input type="checkbox" /> <span>1 c. ketchup</span></li>
+          <li><input type="checkbox" /> <span>1/2 c. sweet chili sauce</span></li>
+          <li><input type="checkbox" /> <span>1/2 c. brown sugar</span></li>
+          <li><input type="checkbox" /> <span>2 tbsp. apple cider vinegar</span></li>
+        </ul>
+      </section>
+
+      <aside class="notes" aria-label="Handwritten notes">
+        <h2>Consider? (Handwritten Notes)</h2>
+        <ul>
+          <li>Using "meatloaf" ground meat instead of ground beef</li>
+          <li>Browning / baking / broiling meatballs before putting in the crockpot</li>
+          <li>Don't roll the meatballs too large</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section aria-labelledby="directions-heading">
+      <h2 id="directions-heading">Directions</h2>
+      <ol class="directions">
+        <li>
+          In a medium bowl, combine ground beef, panko, chives, Worcestershire, eggs, and garlic and stir until well combined. Season with salt and pepper. Roll into 1" meatballs.
+        </li>
+        <li>
+          Add the rest of the ingredients to the slow cooker and stir to combine. Place meatballs on top. Cover the slow cooker and cook on low for about 4 hours, until the meatballs are cooked through.
+        </li>
+        <li>
+          Toss well with the sauce in the slow cooker before serving. Garnish with chives and serve on toothpicks.
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>Page 1 of 3 &middot; Printed 12/28/20, 9:07 AM</span>
+      <a href="https://www.delish.com/cooking/recipe-ideas/recipes/a50599/slow-cooker-party-meatballs-recipe/">
+        Original Delish Recipe
+      </a>
+    </footer>
+  </article>
+</body>
+</html>
